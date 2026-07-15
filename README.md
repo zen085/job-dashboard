@@ -52,7 +52,7 @@ The system runs locally and can be expanded for cloud deployment or automation.
 - Altair
 
 ## Database
-- SQLite / PostgreSQL
+- SQLite
 
 ## Server & API Utilities
 - Uvicorn
